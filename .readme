@@ -1,0 +1,11 @@
+Crear enviroment
+python -m venv venv
+
+Activar enviroment
+venv\Scripts\activate.bat
+
+correr API
+uvicorn main:app --reload
+
+cada ves que se instala algo correr:
+pip freeze > requirements.txt
